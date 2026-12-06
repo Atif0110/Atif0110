@@ -35,15 +35,12 @@ I'm a Data Scientist and AI Software Engineer working across the full lifecycle 
 
 My work spans data engineering, feature engineering, machine learning, time-series forecasting, experimentation, LLM integration, backend development, and deployment.
 
-I particularly enjoy taking something that works in a notebook and turning it into a system that can actually run in production. That means thinking about validation, API design, failure handling, caching, monitoring, and what happens when an external dependency goes down.
+I particularly enjoy taking an idea from notebook to a usable application. That means thinking about validation, API design, failure handling, caching, monitoring, and what happens when an external dependency goes down.
 
 Some of the results I've worked toward:
 
-* 20–35% improvement over baseline in electricity price forecasting
 * 20% reduction in food waste through demand forecasting
 * 15% improvement in gross margin through A/B-tested pricing
-* 95% classification accuracy in a deployed customer churn system
-* 99% data availability in a real-time urban analytics pipeline
 * 100K+ records processed across analytics and forecasting workflows
 
 I studied **Data Science and Applications at IIT Madras (2022–2025)**.
@@ -52,64 +49,80 @@ I studied **Data Science and Applications at IIT Madras (2022–2025)**.
 
 ## `atif@github ~ $ ls projects/`
 
-### 01. European Power Market Forecasting System
+### 01. AI Competitor Research Platform
+
+`Python` `FastAPI` `Playwright` `Firecrawl` `RAG`
+
+A research workflow that collects competitor evidence, validates structured observations against source material, and generates run-scoped reports. The repository includes layered web collection, schema validation, retries, telemetry, and retrieval over stored research.
+
+[View source on GitHub](https://github.com/Atif0110/AI-competitor-research)
+
+---
+
+### 02. European Power Price Forecasting Demo
 
 `Python` `XGBoost` `FastAPI` `ENTSO-E API` `LLM` `Backtesting` `PnL Simulation`
 
-An electricity price forecasting system built around real European energy-market data.
+An hourly day-ahead price forecasting demo with an optional ENTSO-E source and deterministic synthetic sample data. It uses price history and calendar features only; load and renewable fundamentals are not ingested.
 
-I engineered 12+ time-series features including lagged prices, rolling volatility, calendar effects, and multi-period dependencies. The XGBoost model improved forecasting performance by **20–35% over baseline** and outperformed three alternative approaches.
+The model is evaluated one hour ahead against a lag-24 baseline. The trading view applies timestamp-level thresholds and writes an illustrative PnL series against a configured reference price. It excludes fees, slippage, position limits, and execution effects, so it does not establish profitability.
 
-The system goes beyond prediction. Historical forecasts feed into a backtesting and PnL simulation framework covering 12+ months of market data. An LLM layer converts model output into trader-oriented briefs, removing more than three hours of recurring manual reporting each week.
-
-Data quality is handled through an eight-point validation pipeline covering schema checks, anomaly detection, correlations, freshness, and other consistency checks.
+Optional Groq commentary summarizes measured metrics without inferring market drivers or giving a trade recommendation.
 
 **What I worked on**
 
 * Time-series feature engineering
 * XGBoost forecasting
-* Historical backtesting
-* PnL simulation
-* Data-quality validation
-* FastAPI services
-* Programmatic LLM integration
-* Automated reporting
+* Rolling one-hour evaluation
+* Lag-24 baseline comparison
+* Time-series data checks
+* Illustrative PnL simulation
+* Optional metric summary
 
-[View source on GitHub](https://github.com/Atif0110)
+[View source on GitHub](https://github.com/Atif0110/power-forecast-pipeline)
 
 ---
 
-### 02. AI Customer Churn Prediction & Retention Engine
+### 03. AI Customer Churn Scoring Demo
 
 `Python` `FastAPI` `Scikit-learn` `LLM APIs` `Streamlit`
 
-A production-style churn prediction system that combines classical machine learning with an LLM-powered recommendation layer.
+An early FastAPI and Streamlit prototype with a logistic-regression score fit on 18 hand-authored toy profiles, simple profile rules, and optional Groq commentary. There is no real customer training cohort, held-out accuracy, calibration, percentile reference, or causal evidence.
 
-The backend serves a logistic-regression classifier with **95% accuracy**, supporting both real-time inference and batch CSV processing.
-
-Instead of returning only a probability score, the system explains the prediction by surfacing the customer's three strongest churn drivers. An LLM agent then converts those signals into multi-step retention recommendations.
-
-The application also includes a What-If simulation layer so users can explore potential intervention outcomes without requesting a new analysis.
-
-The GenAI layer includes **exponential-backoff retries and rule-based fallback logic**, allowing the application to remain useful when an external LLM service fails.
+The displayed number is an illustrative model score, not a reliable churn probability. The what-if view changes an input and shows how the demo score moves; it cannot estimate the effect of a real retention intervention. Do not use it to make customer decisions.
 
 **What I worked on**
 
-* Classification
-* Feature importance and explainability
-* Real-time inference
-* Batch prediction
-* LLM agent integration
-* Retention recommendations
-* What-If simulations
-* API reliability
-* FastAPI backend
+* Synthetic-data model prototype
+* Input validation and API error handling
+* Rule-based signals
+* Bounded CSV demo
+* Optional LLM commentary and local fallback
+* Illustrative what-if scoring
 
-[Live application](https://ai-customer-churn-intelligence.streamlit.app/) · [View source on GitHub](https://github.com/Atif0110)
+[Live application](https://ai-customer-churn-intelligence.streamlit.app/) · [View source on GitHub](https://github.com/Atif0110/ai-customer-churn-intelligence)
+
+### 04. OpenClaw Local Assistant Prototype
+
+`Node.js` `SQLite` `Ollama` `OpenAI`
+
+A local chat prototype with approval-gated agent drafts and scheduled dry-run logs. It does not include browser automation or publish comments or posts to external platforms. Its current security model is for loopback-only local use, not a multi-user deployment.
+
+[View source on GitHub](https://github.com/Atif0110/openclaw-desktop-assistant)
 
 ---
 
-### 03. Meteograph
+### 05. TrustLayer Agent Authorization
+
+`FastAPI` `PostgreSQL` `SQLAlchemy` `React` `Docker Compose`
+
+A multi-tenant authorization API for agent actions. It combines a default-deny policy evaluator with organization-scoped approvals and an append-only audit trail. Agent credentials are stored as hashes and shown only when created or rotated.
+
+[View source on GitHub](https://github.com/Atif0110/TrustLayer)
+
+---
+
+### 06. Meteograph
 
 `Python` `FastAPI` `JavaScript` `OpenWeatherMap` `TomTom` `OpenStreetMap`
 
@@ -137,13 +150,13 @@ The frontend intentionally avoids a JavaScript framework or build system. It is 
 
 ---
 
-### 04. Real-Time Urban Analytics Dashboard
+### 07. Real-Time Urban Analytics Dashboard
 
 `Python` `REST APIs` `ARIMA` `Anomaly Detection` `Streamlit` `PyDeck`
 
 A real-time analytics system combining traffic, weather, and air-quality data from three external APIs.
 
-The pipeline validates incoming schemas, handles API failures, caches responses for three minutes, and maintains approximately **99% data availability**.
+The pipeline validates incoming schemas, handles API failures, and caches responses for three minutes. I omit an uptime metric because the repository does not include a documented monitoring window.
 
 Forecasting and anomaly-detection modules identify unusual conditions while the dashboard provides multi-city comparison, geospatial visualization, and real-time alerts.
 
@@ -162,7 +175,7 @@ Forecasting and anomaly-detection modules identify unusual conditions while the 
 
 ---
 
-### 05. Shravan
+### 08. Shravan
 
 `Flutter` `Flask` `Groq` `Selenium`
 
