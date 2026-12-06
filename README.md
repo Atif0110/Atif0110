@@ -57,35 +57,31 @@ Contributing to `inspect-robots`, an open-source evaluation framework for physic
 
 ---
 
+
 ## Projects
 
-### AI Competitor Research Platform
+### 1. AI Competitor Research Platform
+[Live Demo](https://ai-competitor-research-web.onrender.com/) · [GitHub](https://github.com/Atif0110/AI-competitor-research)
 
-A research platform that collects competitor information, validates observations and produces evidence-backed reports.
+*Python · FastAPI · React · Firecrawl · Playwright · PostgreSQL · ChromaDB · Groq · OpenAI · Anthropic · Docker*
 
-**Stack:** Python, FastAPI, React, Firecrawl, Playwright, PostgreSQL, ChromaDB, Groq, OpenAI, Anthropic, Docker
+Built an AI-powered competitive intelligence platform that collects competitor information, validates findings and generates structured research reports.
 
-- Built a research pipeline with evidence provenance and run-specific analysis.
-- Combined Firecrawl, Playwright and HTTP fallback for web collection.
+- Developed a multi-layered web collection pipeline using Firecrawl, Playwright and HTTP fallback.
 - Added schema-validated extraction, corrective retries and run-level telemetry.
-- Built a RAG workflow over stored research.
+- Built a RAG workflow over stored research, with evidence provenance for generated insights.
 
-[Repository](https://github.com/Atif0110/AI-competitor-research) · [Live application](https://ai-competitor-research-web.onrender.com/)
+### 2. AI Customer Churn Intelligence
+[Live Application](https://ai-customer-churn-intelligence.streamlit.app/) · [Backend API](https://ai-customer-churn-intelligence.onrender.com/)
 
-### OpenClaw
+*Python · FastAPI · Streamlit · Scikit-learn · Groq · Llama*
 
-A local-first automation assistant that turns natural-language tasks into scheduled browser workflows, with approval before execution.
+Built a customer churn analysis platform that uses machine learning and LLM-powered insights to help identify customers at risk of leaving.
 
-**Stack:** Node.js, Express, Playwright, node-cron, SQLite, Ollama, OpenAI
-
-- Added a preview and explicit approval step before an automation runs.
-- Supports local Ollama models and hosted models depending on configuration.
-- Runs approved agents through Playwright on a schedule.
-- Keeps local execution records.
-
-[GitHub](https://github.com/Atif0110)
-
----
+- Worked with a dataset of 7,000+ customer records to analyse churn patterns and predict customer attrition.
+- Developed a machine learning pipeline with an accuracy of approximately 85%.
+- Built a Streamlit interface backed by FastAPI to make predictions and explore customer churn insights.
+- Integrated Groq and Llama to support AI-generated explanations and analysis.
 
 ## Tools & Technologies
 
