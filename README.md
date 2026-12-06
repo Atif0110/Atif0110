@@ -1,303 +1,277 @@
+
 <h1 align="center">Mohd Atif</h1>
 
-<p align="center">
-  <strong>Data Scientist · AI Engineer</strong>
-</p>
+<h3 align="center">
+  AI Systems Builder | Applied AI | Automation | Data Products
+</h3>
 
 <p align="center">
-  I build data-driven systems that go beyond notebooks,<br>
-  including forecasting models, APIs and LLM-powered applications.
+  I build practical AI-powered applications, automation workflows,
+  and data-driven systems that solve real problems.
+  <br/>
+  From researching an idea and designing the workflow to building,
+  testing, and improving the application.
 </p>
 
 <p align="center">
   <a href="https://atif0110.github.io/Portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-atif0110.github.io-d01117?style=flat&logo=vercel&logoColor=white&labelColor=0d1117" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-0d1117?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
   <a href="https://linkedin.com/in/mohd-atif01">
-    <img src="https://img.shields.io/badge/LinkedIn-Mohd_Atif-d01117?style=flat&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:data.atif001@gmail.com">
-    <img src="https://img.shields.io/badge/Email-data.atif001%40gmail.com-d01117?style=flat&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-0d1117?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Atif0110/Atif0110/main/assets/hero.svg"
-       alt="Mohd Atif - Data Science and Software Engineering"
-       width="900">
+       alt="Mohd Atif - AI and Software Systems"
+       width="900"/>
 </p>
 
 ---
 
-## `atif@github ~ $ whoami`
+## About Me
 
-I'm a Data Scientist and AI Software Engineer working across the full lifecycle of data products.
+I'm an early-career AI and software systems builder with a background in Data Science from IIT Madras.
 
-My work spans data engineering, feature engineering, machine learning, time-series forecasting, experimentation, LLM integration, backend development, and deployment.
+I enjoy working on problems where the solution involves more than just writing code or training a model.
 
-I particularly enjoy taking an idea from notebook to a usable application. That means thinking about validation, API design, failure handling, caching, monitoring, and what happens when an external dependency goes down.
+My approach usually involves:
 
-Some of the results I've worked toward:
+- Understanding the problem and researching possible solutions.
+- Breaking down ideas into practical workflows.
+- Using AI tools and development frameworks to build applications.
+- Integrating APIs, databases, LLMs and external services.
+- Testing systems, identifying failures and improving reliability.
+- Measuring whether the solution actually makes a difference.
 
-* 20% reduction in food waste through demand forecasting
-* 15% improvement in gross margin through A/B-tested pricing
-* 100K+ inventory records analyzed in restaurant forecasting work
+I'm particularly interested in building systems that make repetitive work easier, improve decision-making and turn manual processes into usable workflows.
 
-I studied **Data Science and Applications at IIT Madras**.
+### A few things I've worked on
+
+- An AI-powered competitor research platform.
+- An approval-based local AI assistant.
+- An authorization system for AI agent actions.
+- Time-series forecasting and data pipelines.
+- A voice-first health companion application.
+
+### Business impact
+
+- Reduced food waste by **20%** through demand forecasting.
+- Improved gross margins by **15%** through pricing experiments.
+- Analyzed **100K+ inventory records** to improve operational decisions.
+- Reduced manual reporting time by **40%** through SQL automation.
 
 ---
 
-## `atif@github ~ $ ls projects/`
+## Featured Projects
+
+These are some of the systems I've worked on. Each project includes its source code and implementation details.
 
 ### 01. AI Competitor Research Platform
 
-`Python` `FastAPI` `Playwright` `Firecrawl` `RAG`
+**Python · FastAPI · Playwright · Firecrawl · RAG**
 
-A research workflow that collects competitor evidence, validates structured observations against source material, and generates run-scoped reports. The repository includes layered web collection, schema validation, retries, telemetry, and retrieval over stored research.
+An AI-assisted research platform designed to collect competitor information, validate findings against source material and generate structured research reports.
 
-[View source on GitHub](https://github.com/Atif0110/AI-competitor-research)
+**What I worked on:**
+- Web data collection and extraction.
+- Research workflows and source validation.
+- Retrieval-augmented generation.
+- Structured data validation.
+- Retry handling and provider fallbacks.
+- Automated PDF report generation.
 
----
-
-### 02. European Power Price Forecasting Demo
-
-`Python` `XGBoost` `FastAPI` `ENTSO-E API` `LLM` `Backtesting` `PnL Simulation`
-
-An hourly day-ahead price forecasting demo with an optional ENTSO-E source and deterministic synthetic sample data. It uses price history and calendar features only; load and renewable fundamentals are not ingested.
-
-The model is evaluated one hour ahead against a lag-24 baseline. The trading view applies timestamp-level thresholds and writes an illustrative PnL series against a configured reference price. It excludes fees, slippage, position limits, and execution effects, so it does not establish profitability.
-
-Optional Groq commentary summarizes measured metrics without inferring market drivers or giving a trade recommendation.
-
-**What I worked on**
-
-* Time-series feature engineering
-* XGBoost forecasting
-* Rolling one-hour evaluation
-* Lag-24 baseline comparison
-* Time-series data checks
-* Illustrative PnL simulation
-* Optional metric summary
-
-[View source on GitHub](https://github.com/Atif0110/power-forecast-pipeline)
+[GitHub Repository](https://github.com/Atif0110/AI-competitor-research)
 
 ---
 
-### 03. AI Customer Churn Scoring Demo
+### 02. OpenClaw – Local AI Assistant
 
-`Python` `FastAPI` `Scikit-learn` `LLM APIs` `Streamlit`
+**Node.js · SQLite · Ollama · OpenAI**
 
-An early FastAPI and Streamlit prototype with a logistic-regression score fit on 18 hand-authored toy profiles, simple profile rules, and optional Groq commentary. There is no real customer training cohort, held-out accuracy, calibration, percentile reference, or causal evidence.
+A local AI assistant prototype that converts natural-language instructions into approval-gated agent drafts and scheduled dry-run workflows.
 
-The displayed number is an illustrative model score, not a reliable churn probability. The what-if view changes an input and shows how the demo score moves; it cannot estimate the effect of a real retention intervention. Do not use it to make customer decisions.
+The idea is to make AI-assisted task execution more controlled, with human approval before actions are carried out.
 
-**What I worked on**
+**What I worked on:**
+- Local AI assistant architecture.
+- LLM integration.
+- Natural-language task handling.
+- Approval-based execution flow.
+- SQLite persistence.
+- Scheduled dry-run logging.
 
-* Synthetic-data model prototype
-* Input validation and API error handling
-* Rule-based signals
-* Bounded CSV demo
-* Optional LLM commentary and local fallback
-* Illustrative what-if scoring
-
-[Live application](https://ai-customer-churn-intelligence.streamlit.app/) · [View source on GitHub](https://github.com/Atif0110/ai-customer-churn-intelligence)
-
-### 04. OpenClaw Local Assistant Prototype
-
-`Node.js` `SQLite` `Ollama` `OpenAI`
-
-A local chat prototype with approval-gated agent drafts and scheduled dry-run logs. It does not include browser automation or publish comments or posts to external platforms. Its current security model is for loopback-only local use, not a multi-user deployment.
-
-[View source on GitHub](https://github.com/Atif0110/openclaw-desktop-assistant)
+[GitHub Repository](https://github.com/Atif0110/openclaw-desktop-assistant)
 
 ---
 
-### 05. TrustLayer Agent Authorization
+### 03. TrustLayer – AI Agent Authorization
 
-`FastAPI` `PostgreSQL` `SQLAlchemy` `React` `Docker Compose`
+**FastAPI · PostgreSQL · SQLAlchemy · React · Docker**
 
-A multi-tenant authorization API for agent actions. It combines a default-deny policy evaluator with organization-scoped approvals and an append-only audit trail. Agent credentials are stored as hashes and shown only when created or rotated.
+An authorization system designed to control what AI agents are allowed to do.
 
-[View source on GitHub](https://github.com/Atif0110/TrustLayer)
+It uses a default-deny policy engine, approval workflows and append-only audit logs to make agent actions more controlled and traceable.
 
----
+**What I worked on:**
+- Policy evaluation engine.
+- Organization-scoped authorization.
+- Human approval workflows.
+- Agent credential management.
+- Audit logging.
+- API development and testing.
 
-### 06. Meteograph
-
-`Python` `FastAPI` `JavaScript` `OpenWeatherMap` `TomTom` `OpenStreetMap`
-
-A weather dashboard that combines traditional forecasting with smart-city analytics.
-
-Meteograph brings weather, air quality, traffic, alerts, and trend information into a single interface. The application supports both live API data and deterministic mock data, allowing the entire system to run without API keys.
-
-The backend keeps external API calls server-side, adds short-lived caching, and aggregates multiple data sources into a consistent frontend response.
-
-The frontend intentionally avoids a JavaScript framework or build system. It is built with plain HTML, CSS, and modular JavaScript.
-
-**What I worked on**
-
-* FastAPI backend architecture
-* External API integration
-* Weather and air-quality aggregation
-* Traffic data processing
-* API caching
-* Mock-data fallback
-* Interactive dashboard
-* Animated weather scenes
-* REST API design
-
-[View source on GitHub](https://github.com/Atif0110)
+[GitHub Repository](https://github.com/Atif0110/TrustLayer)
 
 ---
 
-### 07. Real-Time Urban Analytics Dashboard
+### 04. European Power Price Forecasting
 
-`Python` `REST APIs` `ARIMA` `Anomaly Detection` `Streamlit` `PyDeck`
+**Python · XGBoost · FastAPI · ENTSO-E API**
 
-A real-time analytics system combining traffic, weather, and air-quality data from three external APIs.
+A time-series forecasting application for hourly European day-ahead electricity prices.
 
-The pipeline validates incoming schemas, handles API failures, and caches responses for three minutes. I omit an uptime metric because the repository does not include a documented monitoring window.
+The project explores forecasting, baseline comparison and an illustrative trading simulation.
 
-Forecasting and anomaly-detection modules identify unusual conditions while the dashboard provides multi-city comparison, geospatial visualization, and real-time alerts.
+**What I worked on:**
+- Time-series feature engineering.
+- XGBoost forecasting.
+- Rolling one-hour evaluation.
+- Lag-24 baseline comparison.
+- Data validation.
+- Illustrative PnL simulation.
 
-**What I worked on**
+The trading simulation is educational and does not establish real-world profitability.
 
-* Multi-source API integration
-* Data validation
-* Error handling
-* Real-time caching
-* ARIMA forecasting
-* Anomaly detection
-* Geospatial analytics
-* Interactive dashboards
-
-[Live application](https://smart-city-analytics.streamlit.app/) · [View source on GitHub](https://github.com/Atif0110)
+[GitHub Repository](https://github.com/Atif0110/power-forecast-pipeline)
 
 ---
 
-### 08. Shravan
+### 05. Shravan – Voice-First Health Companion
 
-`Flutter` `Flask` `Groq` `Selenium`
+**Flutter · Flask · SQLAlchemy · Groq**
 
-A voice-first health companion application built around conversational interaction, medicine reminders, and hospital discovery.
+A conversational health companion built around medicine reminders, health logs, emergency contacts and hospital discovery.
 
-The project placed **5th out of 30 teams at IIT Madras**.
+The project secured **5th place among 30 teams at IIT Madras**.
 
-I later revisited the application from a security perspective and fixed several architectural issues, including exposed API keys, overly permissive CORS, missing authentication checks, and a root-cause session-credential issue where frontend requests were not sending authentication information.
+**What I worked on:**
+- Flask backend development.
+- LLM integration.
+- Voice-based interaction.
+- Authentication and session handling.
+- API security improvements.
+- CORS and credential handling.
 
-**What I worked on**
-
-* Flask backend
-* Flutter application
-* LLM integration
-* Voice interaction
-* Web scraping
-* Authentication
-* API security
-* CORS configuration
-
-[View source on GitHub](https://github.com/Atif0110/Shravan-Application)
+[GitHub Repository](https://github.com/Atif0110/Shravan-Application)
 
 ---
 
-## `atif@github ~ $ cat stack.md`
+## Experience
 
-### Machine Learning
+### Data Scientist | Arabania Indo-Arabic Restaurant
+
+Lucknow, India
+
+- Built demand-forecasting models across 100K+ inventory records, reducing food waste by 20% and procurement costs by 12%.
+- Designed and analyzed pricing experiments that contributed to a 15% improvement in gross margin within two months.
+- Developed SKU performance models, contributing to a 12% operational improvement.
+- Automated SQL reporting workflows, reducing manual reporting time by 40%.
+- Built Power BI dashboards to track operational and business KPIs.
+
+---
+
+## Technical Skills
+
+### AI & LLM Systems
 
 <p>
-  <img src="https://img.shields.io/badge/Python-0d1117?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/XGBoost-0d1117?style=flat&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-0d1117?style=flat&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-0d1117?style=flat&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-0d1117?style=flat&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/statsmodels-0d1117?style=flat&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI-0d1117?style=flat&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Anthropic-0d1117?style=flat"/>
+  <img src="https://img.shields.io/badge/Groq-0d1117?style=flat"/>
+  <img src="https://img.shields.io/badge/LangChain-0d1117?style=flat"/>
 </p>
 
-Time-series forecasting, feature engineering, classification, cross-validation, A/B testing, anomaly detection, backtesting, PnL simulation.
+LLM integration, RAG, embeddings, vector search, prompt engineering, structured outputs, tool calling and agent workflows.
 
-### AI and LLM Systems
+### Programming & Backend
 
 <p>
-  <img src="https://img.shields.io/badge/OpenAI_API-0d1117?style=flat&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Anthropic_API-0d1117?style=flat&logoColor=white" />
-  <img src="https://img.shields.io/badge/Groq-0d1117?style=flat&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-0d1117?style=flat&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-0d1117?style=flat&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat&logo=javascript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-0d1117?style=flat&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Node.js-0d1117?style=flat&logo=node.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Flask-0d1117?style=flat&logo=flask&logoColor=white"/>
 </p>
 
-Programmatic LLM integration, agent development, RAG, embeddings, vector search, prompt engineering, structured outputs, tool calling, retry logic, fallback systems.
+REST APIs, backend architecture, authentication, database design, API integrations and error handling.
 
-### Backend and Infrastructure
+### Data & Machine Learning
 
 <p>
-  <img src="https://img.shields.io/badge/FastAPI-0d1117?style=flat&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-0d1117?style=flat&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-0d1117?style=flat&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-0d1117?style=flat&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-0d1117?style=flat&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-0d1117?style=flat&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/XGBoost-0d1117?style=flat"/>
+  <img src="https://img.shields.io/badge/SQL-0d1117?style=flat&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power_BI-0d1117?style=flat&logo=powerbi&logoColor=white"/>
 </p>
 
-REST APIs, Docker, AWS EC2, AWS Lambda, CI/CD, Kubernetes fundamentals, Render, Streamlit Cloud.
+Forecasting, feature engineering, experimentation, classification, data pipelines, analytics and visualization.
 
-### Data
+### Tools & Infrastructure
 
 <p>
-  <img src="https://img.shields.io/badge/SQL-0d1117?style=flat&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/R-0d1117?style=flat&logo=r&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_BI-0d1117?style=flat&logo=powerbi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tableau-0d1117?style=flat&logo=tableau&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-0d1117?style=flat&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-0d1117?style=flat&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=flat&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-0d1117?style=flat&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Playwright-0d1117?style=flat&logo=playwright&logoColor=white"/>
 </p>
 
-SQL, CTEs, window functions, query optimization, database design, data pipelines, analytics, visualization.
+GitHub, CI/CD, Render, Streamlit, Docker Compose, AWS EC2 and Lambda.
 
 ---
 
-## `atif@github ~ $ cat experience.md`
-
-### Data Scientist · Arabania Indo Arabic Restaurant
-
-**Lucknow, India**
-
-* Built demand-forecasting models across **100K+ inventory records**, reducing food waste by 20% and procurement cost by 12%.
-* Designed and analyzed end-to-end A/B pricing experiments, resulting in a **15% gross-margin improvement** within two months.
-* Developed supervised classification models for SKU performance using transactional and behavioral features, contributing to a 12% operational improvement.
-* Built automated SQL analytics pipelines using CTEs and window functions across 100K+ records, reducing manual reporting time by 40%.
-
----
-
-## `atif@github ~ $ cat education.md`
+## Education
 
 **Indian Institute of Technology Madras**
+
 B.S. in Data Science and Applications
 
 **Google Data Analytics Professional Certificate**
 
 ---
 
-## `atif@github ~ $ cat currently.md`
+## What I'm Interested In
 
-I'm particularly interested in building systems at the intersection of:
+I'm interested in opportunities where I can work on:
 
-```text
-Machine Learning
-      +
-Data Engineering
-      +
-LLM Applications
-      +
-Backend Engineering
-      +
-Production Systems
-```
+- Applied AI and AI-powered applications.
+- AI agents and workflow automation.
+- Building internal tools and operational systems.
+- Research, experimentation and data-driven decisions.
+- Backend systems and API integrations.
+- Turning recurring manual processes into reliable workflows.
 
-I like problems where the interesting part isn't just training the model, but making the whole system reliable enough to use.
+I enjoy figuring out how something should work, building an initial version, testing it and improving it based on what actually happens.
 
 ---
 
-## `atif@github ~ $ contact`
+## Let's Connect
 
-If you're working on something involving machine learning, data products, AI applications, or backend systems, I'd be happy to talk.
+I'm always interested in connecting with people building useful products, AI applications and automation systems.
 
-<p>
+<p align="center">
   <a href="https://atif0110.github.io/Portfolio/">Portfolio</a> ·
   <a href="https://linkedin.com/in/mohd-atif01">LinkedIn</a> ·
+  <a href="https://github.com/Atif0110">GitHub</a> ·
   <a href="mailto:data.atif001@gmail.com">Email</a>
+</p>
+
+<p align="center">
+  <i>Build useful things. Test them. Make them better.</i>
 </p>
