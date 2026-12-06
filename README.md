@@ -1,7 +1,7 @@
 <h1 align="center">Mohd Atif</h1>
 
 <p align="center">
-  <strong>Data Scientist · AI Software Engineer</strong>
+  <strong>Data Scientist · AI Engineer</strong>
 </p>
 
 <p align="center">
