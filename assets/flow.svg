@@ -1,0 +1,54 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" fill="none">
+  <defs>
+    <linearGradient id="flow" x1="80" y1="0" x2="1120" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#58B8A8" stop-opacity=".15"/>
+      <stop offset=".48" stop-color="#72A9D8" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#A58BDA" stop-opacity=".15"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M0 75H1200" stroke="#8A9BAA" stroke-opacity=".08"/>
+
+  <g stroke="url(#flow)" stroke-width="1.2">
+    <path d="M35 75H220L280 42H440L500 75H680L740 42H920L980 75H1165"/>
+    <path d="M220 75L280 108H440L500 75"/>
+    <path d="M680 75L740 108H920L980 75"/>
+  </g>
+
+  <g fill="#58B8A8" fill-opacity=".7">
+    <circle cx="35" cy="75" r="2.5"/>
+    <circle cx="220" cy="75" r="2.5"/>
+    <circle cx="440" cy="42" r="2.5"/>
+  </g>
+  <g fill="#72A9D8" fill-opacity=".7">
+    <circle cx="500" cy="75" r="2.5"/>
+    <circle cx="680" cy="75" r="2.5"/>
+    <circle cx="920" cy="42" r="2.5"/>
+  </g>
+  <g fill="#A58BDA" fill-opacity=".7">
+    <circle cx="980" cy="75" r="2.5"/>
+    <circle cx="1165" cy="75" r="2.5"/>
+  </g>
+
+  <g fill="#8A9BAA" fill-opacity=".65" font-family="monospace" font-size="10" letter-spacing="1.2">
+    <text x="35" y="57">INPUT</text>
+    <text x="280" y="28">PROCESSING</text>
+    <text x="500" y="57">MODELS</text>
+    <text x="740" y="28">INTEGRATION</text>
+    <text x="980" y="57">OUTPUT</text>
+  </g>
+
+  <g fill="#72A9D8">
+    <circle r="3">
+      <animateMotion dur="5s" repeatCount="indefinite" path="M35 75H220L280 42H440L500 75H680L740 42H920L980 75H1165"/>
+    </circle>
+    <circle r="2.5" opacity=".65">
+      <animateMotion dur="6.5s" begin="-3s" repeatCount="indefinite" path="M35 75H220L280 42H440L500 75H680L740 42H920L980 75H1165"/>
+    </circle>
+  </g>
+
+  <g stroke="#8A9BAA" stroke-opacity=".12">
+    <path d="M0 132H1200"/>
+  </g>
+</svg>
