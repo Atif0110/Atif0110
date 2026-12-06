@@ -7,7 +7,6 @@
 
 I build AI-powered applications, automate workflows and work with data. My experience spans freelance development, model evaluation, open-source contributions and business operations.
 
-[Portfolio](https://atif0110.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/mohd-atif01/) · [Email](mailto:data.atif001@gmail.com)
 
 </div>
 
