@@ -6,7 +6,7 @@
 
 <p align="center">
   I build data-driven systems that go beyond notebooks,<br>
-  from forecasting and ML models to production APIs and LLM-powered applications.
+  including forecasting models, APIs and LLM-powered applications.
 </p>
 
 <p align="center">
@@ -41,9 +41,9 @@ Some of the results I've worked toward:
 
 * 20% reduction in food waste through demand forecasting
 * 15% improvement in gross margin through A/B-tested pricing
-* 100K+ records processed across analytics and forecasting workflows
+* 100K+ inventory records analyzed in restaurant forecasting work
 
-I studied **Data Science and Applications at IIT Madras (2022–2025)**.
+I studied **Data Science and Applications at IIT Madras**.
 
 ---
 
@@ -266,7 +266,7 @@ SQL, CTEs, window functions, query optimization, database design, data pipelines
 ## `atif@github ~ $ cat education.md`
 
 **Indian Institute of Technology Madras**
-B.S. in Data Science and Applications · 2022–2025
+B.S. in Data Science and Applications
 
 **Google Data Analytics Professional Certificate**
 

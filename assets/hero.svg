@@ -178,28 +178,28 @@
         font-family="monospace"
         font-size="13"
         fill="#8b949e">
-    system status
+    current work
   </text>
 
   <text x="150" y="225"
         font-family="monospace"
         font-size="13"
         fill="#27c93f">
-    ● ONLINE
+    Data / AI
   </text>
 
   <text x="270" y="225"
         font-family="monospace"
         font-size="13"
         fill="#8b949e">
-    model
+    focus
   </text>
 
   <text x="325" y="225"
         font-family="monospace"
         font-size="13"
         fill="#f0f6fc">
-    production-ready
+    Research and software
   </text>
 
   <!-- Metrics -->
@@ -212,14 +212,14 @@
           font-family="monospace"
           font-size="11"
           fill="#8b949e">
-      FORECAST IMPROVEMENT
+      RESEARCH WORK
     </text>
 
     <text x="15" y="39"
           font-family="monospace"
           font-size="15"
           fill="#d01117">
-      +20–35%
+      Evidence and sources
     </text>
 
   </g>
@@ -233,14 +233,14 @@
           font-family="monospace"
           font-size="11"
           fill="#8b949e">
-      CLASSIFICATION
+      DATA WORK
     </text>
 
     <text x="15" y="39"
           font-family="monospace"
           font-size="15"
           fill="#d01117">
-      95% accuracy
+      Forecasting and analysis
     </text>
 
   </g>
@@ -254,14 +254,14 @@
           font-family="monospace"
           font-size="11"
           fill="#8b949e">
-      SYSTEM
+      SOFTWARE
     </text>
 
     <text x="15" y="39"
           font-family="monospace"
           font-size="15"
           fill="#d01117">
-      ML + APIs + LLMs
+      APIs and LLMs
     </text>
 
   </g>
