@@ -1,238 +1,124 @@
 
-<h1 align="center">Mohd Atif</h1>
+<div align="center">
 
-<h3 align="center">
-  AI Systems Builder | Applied AI | Automation | Data Products
-</h3>
+# Mohd Atif
 
-<p align="center">
-  I build practical AI-powered applications, automation workflows,
-  and data-driven systems that solve real problems.
-  <br/>
-  From researching an idea and designing the workflow to building,
-  testing, and improving the application.
-</p>
+**AI · Software · Data**
 
-<p align="center">
-  <a href="https://atif0110.github.io/Portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-0d1117?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="https://linkedin.com/in/mohd-atif01">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:data.atif001@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-0d1117?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+Building applications, exploring ideas, and figuring out how to make things work.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Atif0110/Atif0110/main/assets/hero.svg"
-       alt="Mohd Atif - AI and Software Systems"
-       width="900"/>
-</p>
+<br/>
 
----
+<a href="https://atif0110.github.io/Portfolio/">
+  Portfolio
+</a>
+&nbsp; · &nbsp;
+<a href="https://www.linkedin.com/in/mohd-atif01/">
+  LinkedIn
+</a>
+&nbsp; · &nbsp;
+<a href="mailto:data.atif001@gmail.com">
+  Email
+</a>
 
-## About Me
+<br/><br/>
 
-I'm an early-career AI and software systems builder with a background in Data Science from IIT Madras.
+</div>
 
-I enjoy working on problems where the solution involves more than just writing code or training a model.
+## A little about me
 
-My approach usually involves:
+I'm interested in the space between software, AI and data.
 
-- Understanding the problem and researching possible solutions.
-- Breaking down ideas into practical workflows.
-- Using AI tools and development frameworks to build applications.
-- Integrating APIs, databases, LLMs and external services.
-- Testing systems, identifying failures and improving reliability.
-- Measuring whether the solution actually makes a difference.
+I enjoy taking an idea, understanding the problem behind it, and working through the process of turning it into something useful. Sometimes that means building an application, sometimes experimenting with a model, and sometimes connecting different tools and services into a working system.
 
-I'm particularly interested in building systems that make repetitive work easier, improve decision-making and turn manual processes into usable workflows.
+Most of my recent work has involved Python, backend development, LLM integrations, automation and data-driven applications.
 
-### A few things I've worked on
-
-- An AI-powered competitor research platform.
-- An approval-based local AI assistant.
-- An authorization system for AI agent actions.
-- Time-series forecasting and data pipelines.
-- A voice-first health companion application.
-
-### Business impact
-
-- Reduced food waste by **20%** through demand forecasting.
-- Improved gross margins by **15%** through pricing experiments.
-- Analyzed **100K+ inventory records** to improve operational decisions.
-- Reduced manual reporting time by **40%** through SQL automation.
+I studied Data Science and Applications at IIT Madras.
 
 ---
 
-## Featured Projects
+## Things I've been working on
 
-These are some of the systems I've worked on. Each project includes its source code and implementation details.
+### AI Competitor Research
 
-### 01. AI Competitor Research Platform
+A research application that collects competitor information, validates findings against source material and generates structured reports.
 
-**Python · FastAPI · Playwright · Firecrawl · RAG**
+`Python` `FastAPI` `Playwright` `RAG`
 
-An AI-assisted research platform designed to collect competitor information, validate findings against source material and generate structured research reports.
+[Repository](https://github.com/Atif0110/AI-competitor-research)
 
-**What I worked on:**
-- Web data collection and extraction.
-- Research workflows and source validation.
-- Retrieval-augmented generation.
-- Structured data validation.
-- Retry handling and provider fallbacks.
-- Automated PDF report generation.
+### OpenClaw
 
-[GitHub Repository](https://github.com/Atif0110/AI-competitor-research)
+A local AI assistant prototype exploring natural-language task handling, approval-based execution and scheduled workflows.
 
----
+`Node.js` `SQLite` `Ollama` `OpenAI`
 
-### 02. OpenClaw – Local AI Assistant
+[Repository](https://github.com/Atif0110/openclaw-desktop-assistant)
 
-**Node.js · SQLite · Ollama · OpenAI**
+### TrustLayer
 
-A local AI assistant prototype that converts natural-language instructions into approval-gated agent drafts and scheduled dry-run workflows.
+An authorization layer for AI agent actions, built around policy evaluation, human approvals and audit trails.
 
-The idea is to make AI-assisted task execution more controlled, with human approval before actions are carried out.
+`FastAPI` `PostgreSQL` `React` `Docker`
 
-**What I worked on:**
-- Local AI assistant architecture.
-- LLM integration.
-- Natural-language task handling.
-- Approval-based execution flow.
-- SQLite persistence.
-- Scheduled dry-run logging.
+[Repository](https://github.com/Atif0110/TrustLayer)
 
-[GitHub Repository](https://github.com/Atif0110/openclaw-desktop-assistant)
+### European Power Price Forecasting
 
----
+An hourly electricity price forecasting project using time-series features, XGBoost and rolling evaluation.
 
-### 03. TrustLayer – AI Agent Authorization
+`Python` `XGBoost` `FastAPI` `ENTSO-E`
 
-**FastAPI · PostgreSQL · SQLAlchemy · React · Docker**
+[Repository](https://github.com/Atif0110/power-forecast-pipeline)
 
-An authorization system designed to control what AI agents are allowed to do.
+### Shravan
 
-It uses a default-deny policy engine, approval workflows and append-only audit logs to make agent actions more controlled and traceable.
+A voice-first health companion with conversational interaction, medicine reminders and hospital discovery. Ranked 5th among 30 teams at IIT Madras.
 
-**What I worked on:**
-- Policy evaluation engine.
-- Organization-scoped authorization.
-- Human approval workflows.
-- Agent credential management.
-- Audit logging.
-- API development and testing.
+`Flutter` `Flask` `SQLAlchemy` `Groq`
 
-[GitHub Repository](https://github.com/Atif0110/TrustLayer)
+[Repository](https://github.com/Atif0110/Shravan-Application)
 
----
+### Meteograph
 
-### 04. European Power Price Forecasting
+A weather and environmental dashboard bringing together weather, air quality and traffic information through external APIs.
 
-**Python · XGBoost · FastAPI · ENTSO-E API**
+`Python` `FastAPI` `JavaScript`
 
-A time-series forecasting application for hourly European day-ahead electricity prices.
-
-The project explores forecasting, baseline comparison and an illustrative trading simulation.
-
-**What I worked on:**
-- Time-series feature engineering.
-- XGBoost forecasting.
-- Rolling one-hour evaluation.
-- Lag-24 baseline comparison.
-- Data validation.
-- Illustrative PnL simulation.
-
-The trading simulation is educational and does not establish real-world profitability.
-
-[GitHub Repository](https://github.com/Atif0110/power-forecast-pipeline)
-
----
-
-### 05. Shravan – Voice-First Health Companion
-
-**Flutter · Flask · SQLAlchemy · Groq**
-
-A conversational health companion built around medicine reminders, health logs, emergency contacts and hospital discovery.
-
-The project secured **5th place among 30 teams at IIT Madras**.
-
-**What I worked on:**
-- Flask backend development.
-- LLM integration.
-- Voice-based interaction.
-- Authentication and session handling.
-- API security improvements.
-- CORS and credential handling.
-
-[GitHub Repository](https://github.com/Atif0110/Shravan-Application)
+[Explore GitHub](https://github.com/Atif0110)
 
 ---
 
 ## Experience
 
-### Data Scientist | Arabania Indo-Arabic Restaurant
+**Data Scientist · Arabania Indo-Arabic Restaurant**
 
-Lucknow, India
+Worked on forecasting, pricing experiments, operational analytics and reporting automation.
 
-- Built demand-forecasting models across 100K+ inventory records, reducing food waste by 20% and procurement costs by 12%.
-- Designed and analyzed pricing experiments that contributed to a 15% improvement in gross margin within two months.
-- Developed SKU performance models, contributing to a 12% operational improvement.
-- Automated SQL reporting workflows, reducing manual reporting time by 40%.
-- Built Power BI dashboards to track operational and business KPIs.
+- Reduced food waste by 20% through demand forecasting.
+- Reduced procurement costs by 12%.
+- Contributed to a 15% gross-margin improvement through pricing experiments.
+- Reduced manual reporting time by 40% using SQL automation.
 
 ---
 
-## Technical Skills
+## Tools I work with
 
-### AI & LLM Systems
+**Languages**
 
-<p>
-  <img src="https://img.shields.io/badge/OpenAI-0d1117?style=flat&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Anthropic-0d1117?style=flat"/>
-  <img src="https://img.shields.io/badge/Groq-0d1117?style=flat"/>
-  <img src="https://img.shields.io/badge/LangChain-0d1117?style=flat"/>
-</p>
+Python · JavaScript · SQL · R
 
-LLM integration, RAG, embeddings, vector search, prompt engineering, structured outputs, tool calling and agent workflows.
+**AI & Machine Learning**
 
-### Programming & Backend
+OpenAI · Anthropic · Groq · Scikit-learn · XGBoost · LangChain
 
-<p>
-  <img src="https://img.shields.io/badge/Python-0d1117?style=flat&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat&logo=javascript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-0d1117?style=flat&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-0d1117?style=flat&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flask-0d1117?style=flat&logo=flask&logoColor=white"/>
-</p>
+**Backend & Data**
 
-REST APIs, backend architecture, authentication, database design, API integrations and error handling.
+FastAPI · Flask · PostgreSQL · SQLite · Pandas
 
-### Data & Machine Learning
+**Infrastructure & Tools**
 
-<p>
-  <img src="https://img.shields.io/badge/Pandas-0d1117?style=flat&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-0d1117?style=flat&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/XGBoost-0d1117?style=flat"/>
-  <img src="https://img.shields.io/badge/SQL-0d1117?style=flat&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power_BI-0d1117?style=flat&logo=powerbi&logoColor=white"/>
-</p>
-
-Forecasting, feature engineering, experimentation, classification, data pipelines, analytics and visualization.
-
-### Tools & Infrastructure
-
-<p>
-  <img src="https://img.shields.io/badge/Git-0d1117?style=flat&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-0d1117?style=flat&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=flat&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-0d1117?style=flat&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Playwright-0d1117?style=flat&logo=playwright&logoColor=white"/>
-</p>
-
-GitHub, CI/CD, Render, Streamlit, Docker Compose, AWS EC2 and Lambda.
+Docker · Git · GitHub · AWS · Playwright · Streamlit
 
 ---
 
@@ -242,36 +128,12 @@ GitHub, CI/CD, Render, Streamlit, Docker Compose, AWS EC2 and Lambda.
 
 B.S. in Data Science and Applications
 
-**Google Data Analytics Professional Certificate**
-
 ---
 
-## What I'm Interested In
+<div align="center">
 
-I'm interested in opportunities where I can work on:
+*Always curious about how things work, and what can be built next.*
 
-- Applied AI and AI-powered applications.
-- AI agents and workflow automation.
-- Building internal tools and operational systems.
-- Research, experimentation and data-driven decisions.
-- Backend systems and API integrations.
-- Turning recurring manual processes into reliable workflows.
+<a href="mailto:data.atif001@gmail.com">Get in touch</a>
 
-I enjoy figuring out how something should work, building an initial version, testing it and improving it based on what actually happens.
-
----
-
-## Let's Connect
-
-I'm always interested in connecting with people building useful products, AI applications and automation systems.
-
-<p align="center">
-  <a href="https://atif0110.github.io/Portfolio/">Portfolio</a> ·
-  <a href="https://linkedin.com/in/mohd-atif01">LinkedIn</a> ·
-  <a href="https://github.com/Atif0110">GitHub</a> ·
-  <a href="mailto:data.atif001@gmail.com">Email</a>
-</p>
-
-<p align="center">
-  <i>Build useful things. Test them. Make them better.</i>
-</p>
+</div>
