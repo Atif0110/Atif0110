@@ -3,104 +3,115 @@
 
 # Mohd Atif
 
-**Data · AI · Software**
+**Applied AI · Automation · Data**
 
-I like building things with data and software. Most of my work has been around Python, machine learning, APIs and applications that solve practical problems.
+I build AI-powered applications, automate workflows and work with data. My experience spans freelance development, model evaluation, open-source contributions and business operations.
 
-[Portfolio](https://atif0110.github.io/Portfolio/) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/mohd-atif01/) &nbsp; / &nbsp; [Email](mailto:data.atif001@gmail.com)
+[Portfolio](https://atif0110.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/mohd-atif01/) · [Email](mailto:data.atif001@gmail.com)
 
 </div>
 
 <p align="center">
-  <img src="assets/flow.svg" width="100%" alt="A subtle data flow illustration" />
+  <img src="assets/flow.svg" width="100%" alt="Data moving through connected systems" />
 </p>
+
+---
+
+## Work
+
+### Independent Freelance
+*AI Automation and Web Developer · 2026 · Remote*
+
+Working with clients in the Netherlands and United States on websites and internal workflow automation.
+
+- Built an n8n workflow for a student events platform in Rotterdam.
+- The workflow takes partner Instagram posts through an RSS trigger, uses a vision-capable model to extract event details against a fixed JSON schema, and flags uncertain fields.
+- Added duplicate detection and a human review step. Results go to a reviewable document rather than directly into a live events table.
+
+### Labelbox
+*Contract AI Trainer and Model Evaluator · Dec 2025 – Present · Remote*
+
+- Train and evaluate a voice assistant by reviewing responses against detailed guidelines.
+- Identify and flag model failure modes across structured evaluation tasks.
+- Write evaluation rubrics that capture issues an aggregate score can miss.
+
+### RoboCurve
+*Open Source Contributor · 2026 – Present · Remote*
+
+Contributing to `inspect-robots`, an open-source evaluation framework for physical AI.
+
+- Added Bash and Zsh completion support to the CLI using the standard library, with unit tests and a changelog entry.
+- Added environment diagnostics to the `doctor` command, reporting interpreter, platform, package version and optional dependencies.
+
+### Arabania Indo-Arabic Restaurant
+*Data Scientist · Jun 2024 – May 2025 · Lucknow, India*
+
+- Built demand forecasting models using Python, statsmodels and scikit-learn across 100K+ inventory records. Food waste fell by approximately 20% and procurement costs by 12%.
+- Ran pricing experiments using hypothesis testing and statistical inference. A pricing change was associated with a 15% gross margin improvement within two months.
+- Automated recurring SQL reports using CTEs and window functions, reducing manual reporting effort by around 40%.
+
+### Mythos
+*Growth and Fundraising Support · Contract · Jul 2026 – Aug 2026 · Remote*
+
+- Worked directly with the founder on scaling, growth strategy and customer acquisition.
+- Connected the founder with VCs and funders to support fundraising conversations.
 
 ---
 
 ## Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>AI Competitor Research</strong><br/><br/>
-      A tool that collects competitor information from the web and turns it into structured research reports.<br/><br/>
-      <sub>Python · FastAPI · RAG · Firecrawl</sub><br/>
-      <a href="https://github.com/Atif0110/AI-competitor-research">Source code ↗</a>
-      &nbsp;·&nbsp;
-      <a href="https://ai-competitor-research-web.onrender.com/">Live app ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <strong>TrustLayer</strong><br/><br/>
-      An API for managing AI agent permissions, approval requests and audit logs.<br/><br/>
-      <sub>FastAPI · PostgreSQL · React · Docker</sub><br/>
-      <a href="https://github.com/Atif0110">GitHub ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>OpenClaw</strong><br/><br/>
-      A local assistant prototype for turning natural-language instructions into approval-based automation workflows.<br/><br/>
-      <sub>Node.js · AI · Automation</sub><br/>
-      <a href="https://github.com/Atif0110">GitHub ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <strong>European Power Price Forecasting</strong><br/><br/>
-      A forecasting project exploring electricity prices using historical data and machine learning.<br/><br/>
-      <sub>Python · XGBoost · Pandas · Statsmodels</sub><br/>
-      <a href="https://github.com/Atif0110">GitHub ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Shravan</strong><br/><br/>
-      A voice-first companion concept with health logs, medication reminders and nearby care discovery.<br/><br/>
-      <sub>Vue · Flask · Flutter · SQLAlchemy</sub><br/>
-      <a href="https://github.com/Atif0110">GitHub ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Customer Churn Intelligence</strong><br/><br/>
-      An interactive application exploring customer churn prediction and risk scoring.<br/><br/>
-      <sub>Python · Scikit-learn · FastAPI · Streamlit</sub><br/>
-      <a href="https://ai-customer-churn-intelligence.streamlit.app/">Live app ↗</a>
-    </td>
-  </tr>
-</table>
+### AI Competitor Research Platform
 
-## Experience
+A research platform that collects competitor information, validates observations and produces evidence-backed reports.
 
-**Data Scientist · Arabania Indo-Arabic Restaurant**  
-*June 2024 – May 2025*
+**Stack:** Python, FastAPI, React, Firecrawl, Playwright, PostgreSQL, ChromaDB, Groq, OpenAI, Anthropic, Docker
 
-Worked on inventory forecasting, pricing analysis and operational reporting.
+- Built a research pipeline with evidence provenance and run-specific analysis.
+- Combined Firecrawl, Playwright and HTTP fallback for web collection.
+- Added schema-validated extraction, corrective retries and run-level telemetry.
+- Built a RAG workflow over stored research.
 
-- Analysed over 100K inventory records to support demand planning.
-- Helped reduce food waste by 20% and procurement costs by 12%.
-- Used pricing experiments and analysis to support a 15% gross margin improvement.
-- Built SQL reporting workflows and Power BI dashboards.
+[Repository](https://github.com/Atif0110/AI-competitor-research) · [Live application](https://ai-competitor-research-web.onrender.com/)
 
-## What I use
+### OpenClaw
 
-**Languages**  
-Python, SQL, JavaScript, R
+A local-first automation assistant that turns natural-language tasks into scheduled browser workflows, with approval before execution.
 
-**Data & machine learning**  
-Pandas, NumPy, Scikit-learn, XGBoost, Statsmodels, Power BI
+**Stack:** Node.js, Express, Playwright, node-cron, SQLite, Ollama, OpenAI
 
-**AI & backend**  
-LLM APIs, RAG, FastAPI, Flask, PostgreSQL
+- Added a preview and explicit approval step before an automation runs.
+- Supports local Ollama models and hosted models depending on configuration.
+- Runs approved agents through Playwright on a schedule.
+- Keeps local execution records.
 
-**Tools**  
-Git, Docker, Streamlit
+[GitHub](https://github.com/Atif0110)
+
+---
+
+## Tools & Technologies
+
+**AI systems**  
+Python, JavaScript, LLM APIs, OpenAI, Anthropic, Groq, Gemini, agent workflows, RAG, structured extraction, JSON, n8n, API integrations, human approval workflows, fallback design, evaluation rubrics and baselines.
+
+**Data and machine learning**  
+Python, SQL, Pandas, NumPy, scikit-learn, statsmodels, XGBoost, forecasting, Power BI, Tableau.
+
+**Backend and applications**  
+FastAPI, Flask, REST APIs, PostgreSQL, Docker, React, Streamlit, Flutter, GitHub Actions.
+
+---
 
 ## Education
 
-**B.S. in Data Science and Applications**  
-Indian Institute of Technology Madras
+**Indian Institute of Technology Madras**  
+B.Sc. in Data Science and Applications  
+2022 – 2026
 
 ---
 
 <p align="center">
-  <sub>Thanks for stopping by.</sub><br/>
+  <sub>Always working on something new.</sub><br/><br/>
   <a href="https://atif0110.github.io/Portfolio/">Portfolio</a> ·
-  <a href="mailto:data.atif001@gmail.com">Get in touch</a>
+  <a href="https://www.linkedin.com/in/mohd-atif01/">LinkedIn</a> ·
+  <a href="mailto:data.atif001@gmail.com">Email</a>
 </p>
